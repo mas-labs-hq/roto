@@ -1,0 +1,51 @@
+ROTO TANKS - v1.2 CHANGED FILES
+=================================
+
+*** WHY THE LOGO WAS MISSING ***
+The ROTO TANKS logo (assets/logo.png) has been
+in the package since v1.0. It went missing on
+your hosting because the previous update was
+uploaded from the CHANGED-FILES-ONLY zip,
+which does not carry the full assets folder.
+
+>>> IF THE LOGO OR ANY IMAGE IS MISSING ON
+    YOUR HOSTING, UPLOAD THE FULL PACKAGE
+    (Roto.Tanks.v1.2.zip) INSTEAD <<<
+
+IF YOUR HOSTING IS ALREADY COMPLETE (full
+v1.0 or v1.1 uploaded before), re-upload
+these 12 files to apply v1.2:
+
+  index.html
+  shop.html
+  cart.html
+  checkout.html
+  css/styles.css
+  js/script.js
+  assets/logo.png     <- official ROTO TANKS logo (re-upload
+                          if missing on your hosting)
+  assets/hero-1.jpg   <- umbrella advert hero
+  assets/hero-2.jpg   <- NEW shamba woman advert (Why ROTO)
+  assets/lineup.jpg   <- NEW four-size lineup advert (Colours
+                          & Finishes + empty cart)
+  assets/products/roto-tank.png (all 22 tanks)
+  README-SETUP.txt    <- docs only, no upload needed
+
+WHAT CHANGED IN v1.2
+---------------------
+1. Official ROTO TANKS logo wired through the
+   loading screen, header, drawer and footer,
+   with hard cache-busting (?v=1.2.0) so stale
+   cached files can no longer hide it.
+2. Why ROTO section: the old lifestyle photo is
+   replaced with the shamba advert (woman in
+   yellow touching two ROTO tanks, 'SAVE WATER
+   at your shamba').
+3. Colours & Finishes section + empty cart:
+   new image is the four-size ROTO lineup
+   advert (black tanks, red/white gradient).
+4. Cache busters bumped to ?v=1.2.0 on all
+   pages and images.
+
+AFTER UPLOADING: hard-refresh the site in your
+browser (Ctrl+F5) or open it in a new tab.
